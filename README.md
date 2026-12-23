@@ -6,7 +6,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Senior Data Analyst with 5 years of experience** across product analytics, financial modelling, and analytics engineering, currently working at **Maqsad**, an ed-tech startup.
+I'm a **Senior Data Analyst with 5 years of experience** across product analytics, financial modelling, and analytics engineering, most recently at Maqsad, an ed-tech startup.
 
 I work across data, product, and business, from building reliable data pipelines and financial models to analysing user behaviour, growth, and business performance. My focus is on turning complex data into clear insights that help teams make better decisions.
 
