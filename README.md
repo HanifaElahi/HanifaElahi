@@ -35,7 +35,7 @@ I work across data, product, and business, from building reliable data pipelines
 | **BI & Visualisation**    | `Power BI` · `Apache Superset` · `Looker Studio`                               |
 | **Data Engineering**      | `dbt` · `Apache Spark` · `Apache Iceberg` · `Mage AI` · `Apache Kafka`         |
 | **Marketing & Analytics** | `Google Analytics` · `Mixpanel` · `Meta Ads` · `Google Ads`                    |
-| **AI & Workflow**         | `Claude Code` · `OpenAI API` · · `Azure OpenAI ` · `Git` · `Jupyter` · `Excel` |
+| **AI & Workflow**         | `Claude Code` · `OpenAI API` · `Azure OpenAI` · `Git` · `Jupyter` · `Excel` |
 
 ## 🎓 Education
 
