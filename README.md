@@ -8,7 +8,7 @@
 
 I'm a **Senior Data Analyst with 5 years of experience** across product analytics, financial modelling, and analytics engineering, most recently at Maqsad, an ed-tech startup.
 
-I work across data, product, and business, from building reliable data pipelines and financial models to analysing user behaviour, growth, and business performance. My focus is on turning complex data into clear insights that help teams make better decisions.
+I work across data, product, and business, from building reliable data pipelines and financial models to analysing user behaviour, growth, and business performance. I like starting with messy data and a question nobody has answered yet, and working towards a decision a team can act on.
 
 📍 Karachi, Pakistan (UTC+5) | 🌐 [**Portfolio**](https://hanifaelahi.github.io) | 📄 [**Resume**](https://drive.google.com/file/d/18rQSjIQfLoR_7KUl-8mgOpcFmzF04qrO/view?usp=sharing)
 
@@ -29,13 +29,13 @@ I work across data, product, and business, from building reliable data pipelines
 
 ## 🛠️ Tech Stack
 
-| Category                  | Tools & Technologies                                                   |
-| ------------------------- | ---------------------------------------------------------------------- |
-| **Languages & DBs**       | `Python` · `R` · `SQL` (`MySQL`, `PostgreSQL`, `Trino`, `BigQuery`)    |
-| **BI & Visualisation**    | `Power BI` · `Apache Superset` · `Looker Studio`                       |
-| **Data Engineering**      | `dbt` · `Apache Spark` · `Apache Iceberg` · `Mage AI` · `Apache Kafka` |
-| **Marketing & Analytics** | `Google Analytics` · `Mixpanel` · `Meta Ads` · `Google Ads`            |
-| **AI & Workflow**         | `Claude Code` · `OpenAI API` · `Git` · `Jupyter` · `Excel`             |
+| Category                  | Tools & Technologies                                                           |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| **Languages & DBs**       | `Python` · `SQL` (`MySQL`, `PostgreSQL`, `Trino`, `BigQuery`)                  |
+| **BI & Visualisation**    | `Power BI` · `Apache Superset` · `Looker Studio`                               |
+| **Data Engineering**      | `dbt` · `Apache Spark` · `Apache Iceberg` · `Mage AI` · `Apache Kafka`         |
+| **Marketing & Analytics** | `Google Analytics` · `Mixpanel` · `Meta Ads` · `Google Ads`                    |
+| **AI & Workflow**         | `Claude Code` · `OpenAI API` · · `Azure OpenAI ` · `Git` · `Jupyter` · `Excel` |
 
 ## 🎓 Education
 
